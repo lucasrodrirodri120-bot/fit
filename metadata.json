@@ -1,0 +1,8 @@
+{
+  "name": "Larios Performance",
+  "description": "Plataforma de alto rendimiento deportivo Larios, potenciada por IA para optimización de entrenamiento y salud atlética.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
